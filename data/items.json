@@ -1,5 +1,733 @@
 [
 {
+"id": "https://www.aitimes.com/news/articleView.html?idxno=217880",
+"cat": "뉴스",
+"src": "AI타임스",
+"title": "30일부터 '2026 소프트웨어 주간' 열려…13개 행사에 2만5000명 몰린다",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=217880",
+"date": "2026-11-29T21:00+09:00",
+"summary": "올 한해를 마감하고 내년을 전망하는 'AI·소프트웨어의 향연'이 열린다.과학기술정보통신부는 30일부터 12월4일까지 서울 코엑스와 엘타워 등에서 'AI 경쟁력의 기반, 소프트웨어 대약진'을 주제로 한 '2026 소프트웨어 주간'을 개최한다.이번 행사는 기업의 AI 전환 성과를 나누는 '전환·성장', 제도·시장 변화와 개방…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.kr/news/articleView.html?idxno=42939",
+"cat": "뉴스",
+"src": "인공지능신문",
+"title": "트럼프, 초지능으로 美 국가 핵심 인프라 지킨다…범정부 사이버보안 역량 총동원",
+"url": "https://www.aitimes.kr/news/articleView.html?idxno=42939",
+"date": "2026-11-29T20:41+09:00",
+"summary": "미국이 초지능(Super Intelligence·SI, AI)을 국가안보와 주요 인프라 보호를 위한 전략적 기술로 활용한다. 첨단 인공지능(AI) 모델을 기반으로 사이버보안 취약점을 선제적으로 식별하고 잠재적 위협을 차단하는 한편, 연방정부의 사이버보안 조직과 전문인력, 민간 기술기업의 역량을 결집하는 범정부 대응체계 구…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.kr/news/articleView.html?idxno=42938",
+"cat": "뉴스",
+"src": "인공지능신문",
+"title": "지스트 안창욱 교수팀, AI로 래퍼 김하온의 음색·랩 스타일 구현…SNS 영상 조회 수 700만회 돌파",
+"url": "https://www.aitimes.kr/news/articleView.html?idxno=42938",
+"date": "2026-11-29T20:10+09:00",
+"summary": "인공지능(AI)이 가수의 음색을 재현하는 수준을 넘어 랩·힙합 특유의 빠른 발화와 복잡한 리듬, 아티스트 고유의 음악적 표현 방식까지 구현했다.광주과학기술원(GIST·지스트, 총장 임기철)은 AI학과 안창욱 교수 연구팀과 AI 음악 기업 큐리스틱이 래퍼 김하온(HAON)의 초기 음색과 랩 스타일을 AI로 구현했다고 29일…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.kr/news/articleView.html?idxno=42937",
+"cat": "뉴스",
+"src": "인공지능신문",
+"title": "KT, 소상공인 AI 마케팅 서비스 ‘소마AI’ 출시…홍보 기획부터 콘텐츠 제작·성과 분석까지",
+"url": "https://www.aitimes.kr/news/articleView.html?idxno=42937",
+"date": "2026-11-29T20:03+09:00",
+"summary": "KT가 소상공인의 매장 홍보와 경영 관리를 지원하는 AI 기반 통합 서비스 강화에 나섰다. 29일 KT(대표 박윤영)는 소상공인 전용 플랫폼 ‘사장이지’에 AI 마케팅 서비스 ‘소마AI’를 정식 출시하고, 기존 사업성장리포트를 ‘매출리포트’로 개편했다고 밝혔다.AI 기술 전문기업 커넥트브릭과 공동 개발한 소마AI는 매장 …",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.kr/news/articleView.html?idxno=42936",
+"cat": "뉴스",
+"src": "인공지능신문",
+"title": "GS, 동해에 1.2기가와트급 AI 데이터센터 착공…대한민국 초대형 AI 인프라 시대 개막",
+"url": "https://www.aitimes.kr/news/articleView.html?idxno=42936",
+"date": "2026-11-29T19:57+09:00",
+"summary": "대한민국 최초의 기가와트(GW)급 인공지능 데이터센터(AIDC) 메가프로젝트가 강원도 동해에서 첫발을 내디뎠다. 대규모 AI 컴퓨팅 인프라 확보를 넘어 지역의 전력 생산 기반과 산업 생태계를 연계하고, 일자리 창출과 미래 산업 육성을 통해 지역 균형발전의 새로운 성장 모델을 구축한다는 구상이다.GS그룹은 28일 강원도 동…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.kr/news/articleView.html?idxno=42935",
+"cat": "뉴스",
+"src": "인공지능신문",
+"title": "아랍에미리트, 정부 업무 절반을 에이전틱 AI로 전환한다…공무원 8만명 교육·소버린 AI 인프라 구축",
+"url": "https://www.aitimes.kr/news/articleView.html?idxno=42935",
+"date": "2026-11-29T19:13+09:00",
+"summary": "아랍에미리트(UAE)가 인공지능(AI)을 행정업무의 보조 수단으로 활용하는 수준을 넘어 스스로 업무를 계획하고 수행하는 에이전틱 AI(Agentic AI) 기반의 국가 운영체계로 전환에 나선다.정부 업무와 서비스, 행정 절차의 50%를 에이전틱 AI 기반으로 전환하고 연방정부 공무원 8만명을 대상으로 AI 교육을 추진하는…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://it.chosun.com/news/articleView.html?idxno=3000000002070",
+"cat": "뉴스",
+"src": "IT조선",
+"title": "SK, K-AI 얼라이언스 '100개사·100조원' 규모로 키운다",
+"url": "https://it.chosun.com/news/articleView.html?idxno=3000000002070",
+"date": "2026-11-29T18:56+09:00",
+"summary": "SK가 국내외 인공지능(AI) 기업 연합체인 'K-AI 얼라이언스'를 회원사 100개, 기업가치 100조원 규모로 확대한다는 목표를 제시했다. AI 인프라 중심의 투자를 서비스 수익 창출과 재투자로 연결하는 선순환 구조를 구축하기 위해 기업 간 협력을 강화한다는 전략이다.SK AI위원회는 지난 27일 서울 워커힐 호텔에서…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://it.chosun.com/news/articleView.html?idxno=3000000002073",
+"cat": "뉴스",
+"src": "IT조선",
+"title": "오픈AI, 애플 맞고소…AI 기기 두고 공급망 전쟁",
+"url": "https://it.chosun.com/news/articleView.html?idxno=3000000002073",
+"date": "2026-11-29T18:55+09:00",
+"summary": "AI 기기 시장을 둘러싼 오픈AI와 애플 갈등이 격화하고 있다. 애플이 오픈AI를 상대로 영업비밀 침해 소송을 제기한 데 이어 오픈AI도 애플이 자사 기밀을 빼돌리고 부품 공급업체와 협력을 방해했다며 맞소송에 나섰다. AI 서비스 분야에서 협력했던 두 기업이 하드웨어 시장에서 경쟁 관계로 돌아서면서 인재와 기술은 물론 공…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.com/news/articleView.html?idxno=217905",
+"cat": "뉴스",
+"src": "AI타임스",
+"title": "앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=217905",
+"date": "2026-11-29T18:54+09:00",
+"summary": "앤트로픽의 '클로드'가 사용자의 AI 연구를 의도적으로 방해한다는 의혹에 휩싸였다. 앤트로픽은 업무 방해를 목적으로 모델을 훈련한 적이 없다고 반박했으나, AI 개발 속도를 통제하기 위해 최신 모델의 일부 연구 능력을 제한한 사실은 인정했다.앤트로픽의 커뮤니케이션 담당 에드윈 아버스는 27일(현지시간) X를 통해 \"클로드…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.kr/news/articleView.html?idxno=42934",
+"cat": "뉴스",
+"src": "인공지능신문",
+"title": "\"AI 연산 패러다임 바꿀까\"...오픈AI, 행렬 곱셈의 수학적 한계 규명에 도전",
+"url": "https://www.aitimes.kr/news/articleView.html?idxno=42934",
+"date": "2026-11-29T18:39+09:00",
+"summary": "인공지능(AI)이 인간의 지식을 학습하고 활용하는 수준을 넘어 현대 컴퓨팅의 근간을 이루는 수학적 난제에 도전하고 있다.오픈AI(OpenAI)가 AI 모델 학습과 추론, 슈퍼컴퓨팅, 과학 시뮬레이션의 기반이 되는 행렬 곱셈(Matrix Multiplication)의 계산 복잡도 지수가 정확히 9/4(2.25)라는 주장을 …",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://it.chosun.com/news/articleView.html?idxno=3000000002072",
+"cat": "뉴스",
+"src": "IT조선",
+"title": "KT, 소상공인 AI 마케팅 서비스 출시…홍보부터 매출 분석까지",
+"url": "https://it.chosun.com/news/articleView.html?idxno=3000000002072",
+"date": "2026-11-29T18:26+09:00",
+"summary": "KT가 소상공인 매장 홍보와 매출 관리를 지원하는 인공지능(AI) 서비스를 선보인다. 전문 마케팅 인력 없이도 홍보 콘텐츠를 제작하고 소셜미디어(SNS)에 게시하는 것은 물론 마케팅 활동에 따른 매출 변화까지 확인할 수 있다.KT는 29일 소상공인 전용 플랫폼 '사장이지'에 '소상공인 마케팅 AI(소마AI)'를 정식 출시…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.com/news/articleView.html?idxno=217861",
+"cat": "뉴스",
+"src": "AI타임스",
+"title": "아파트 옥상 태양광 전력 세대별로 공유…호주서 AI·ESS 연계 실증",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=217861",
+"date": "2026-11-29T18:20+09:00",
+"summary": "아파트 옥상에서 생산한 태양광 전력을 여러 세대가 공동으로 사용하고 AI로 발전량과 전력 수요를 예측해 에너지저장장치(ESS)를 운영하는 기술이 호주에서 실증된다. 단독주택에 비해 태양광 이용이 어려웠던 공동주택 거주자들의 전기요금 부담을 줄이기 위한 것이다.호주 태양광 기업 JT솔라테크놀로지는 지난 22일(현지시간) 뉴…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.com/news/articleView.html?idxno=217902",
+"cat": "뉴스",
+"src": "AI타임스",
+"title": "미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=217902",
+"date": "2026-11-29T18:19+09:00",
+"summary": "미국의 블랙프라이데이 온라인 매출이 전년 대비 11% 증가하며 사상 최대치를 기록했다. 최근 몇년간 AI가 구매 결정에 미치는 영향이 빠르게 커진 데 이어 올해는 상품 검색과 가격 비교를 넘어 구매까지 대행하는 AI 에이전트가 본격적으로 등장했다.로이터는 28일(현지시간) 어도비 애널리틱스의 데이터를 인용, 미국 소비자들…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.com/news/articleView.html?idxno=217853",
+"cat": "뉴스",
+"src": "AI타임스",
+"title": "알제리, 태양광 760MWp 가동…내년 2.44GWp 규모 발전소 추가 가동 추진",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=217853",
+"date": "2026-11-29T18:15+09:00",
+"summary": "알제리가 3.2기가와트피크(GWp) 규모의 국가 태양광 발전사업 가운데 760메가와트피크(MWp) 규모의 설비를 가동한 데 이어 내년에는 나머지 2.44GWp 규모의 발전소 가동을 추진한다. 증가하는 전력 수요에 대응하고 전력 생산에 사용되는 천연가스 소비를 줄이기 위한 것이다.무라드 아잘 알제리 에너지·재생에너지부 장관…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.com/news/articleView.html?idxno=217852",
+"cat": "뉴스",
+"src": "AI타임스",
+"title": "독일 태양광·배터리 대기업도 경영난…에너파크·바르타 매각 추진",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=217852",
+"date": "2026-11-29T18:15+09:00",
+"summary": "독일 태양광·배터리 산업의 대형 기업들이 잇따라 경영난을 겪고 있다. 독일 기업 구조조정 전문기관의 조사에서 올해 3분기 도산을 신청한 기업 중 매출 규모가 가장 큰 두 곳은 태양광 발전사업 개발사 에너파크와 배터리 제조사 바르타로, 두 기업 모두 매각을 추진하고 있다.독일 기업 구조조정 전문기관 팔켄슈테크(FalkenS…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.kr/news/articleView.html?idxno=42933",
+"cat": "뉴스",
+"src": "인공지능신문",
+"title": "수학적 난제에 도전하는 프런티어 AI…인류의 디지털 암호체계까지 흔들 수 있나",
+"url": "https://www.aitimes.kr/news/articleView.html?idxno=42933",
+"date": "2026-11-29T18:14+09:00",
+"summary": "인공지능(AI)의 수학적 추론 능력이 인간이 오랫동안 해결하지 못한 난제에 도전하는 수준으로 발전하면서 현대 디지털 문명의 근간을 이루는 암호체계의 안전성에도 새로운 우려가 제기되고 있다.그동안 현대 암호체계에 대한 가장 큰 기술적 위협으로 양자컴퓨터가 지목돼 왔지만, 프런티어 AI가 기존 수학적 가정을 뒤흔드는 새로운 …",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.kr/news/articleView.html?idxno=42932",
+"cat": "뉴스",
+"src": "인공지능신문",
+"title": "K-AI 얼라이언스, 회원사 100개·기업가치 100조원 생태계 구축 추진…고객 가치 중심 ‘AI 플라이휠’ 강화",
+"url": "https://www.aitimes.kr/news/articleView.html?idxno=42932",
+"date": "2026-11-29T17:51+09:00",
+"summary": "SK AI위원회가 인공지능(AI) 반도체부터 인프라, 모델, 서비스, 애플리케이션까지 기업 간 기술·사업 역량을 결집해 고객 가치 창출과 수익, 인프라 재투자로 이어지는 ‘AI 플라이휠(AI Flywheel)’ 구축에 나선다.SK AI위원회(위원장 유영상)는 지난 27일 서울 워커힐 호텔에서 ‘K-AI 얼라이언스 서울 밋…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://it.chosun.com/news/articleView.html?idxno=3000000002059",
+"cat": "뉴스",
+"src": "IT조선",
+"title": "NURIE AI Transforms Enterprise Documents into Usable Knowledge for AI Agents [Seoul AI Hub 2027]",
+"url": "https://it.chosun.com/news/articleView.html?idxno=3000000002059",
+"date": "2026-11-29T17:00+09:00",
+"summary": "Company Name: NURIE AICEO: Youngtae Do, Suhee ChoiYear of Establishment: 2024Investment Stage: SeedKey Product: VaultSageIndustry: AI + Mobility & LogisticsTechnology: #GenerativeA…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://it.chosun.com/news/articleView.html?idxno=3000000002050",
+"cat": "뉴스",
+"src": "IT조선",
+"title": "NationA Unlocks New Markets for Narrative-Driven Content with Generative AI [Seoul AI Hub 2027]",
+"url": "https://it.chosun.com/news/articleView.html?idxno=3000000002050",
+"date": "2026-11-29T17:00+09:00",
+"summary": "As generative AI expands beyond standalone image and video creation into narrative-driven content, NationA is bridging content creation with interactive audience experiences throug…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://it.chosun.com/news/articleView.html?idxno=3000000002027",
+"cat": "뉴스",
+"src": "IT조선",
+"title": "단순 서무는 AI·외주…삼성전자, ‘일하는 방식’ 재설계",
+"url": "https://it.chosun.com/news/articleView.html?idxno=3000000002027",
+"date": "2026-11-29T16:00+09:00",
+"summary": "삼성전자가 부서별 행정·서무 업무를 외주화하고 기존 담당 인력을 기술·생산 등 현업 부서에 재배치한다. 인공지능(AI)을 활용해 지원 업무를 효율화하고 기존 인력을 감원하는 대신 현업에 투입해 업무 성과를 높이겠다는 구상이다.27일 업계에 따르면 삼성전자는 최근 디바이스솔루션(DS)부문과 주요 기술 조직을 중심으로 부서 …",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://it.chosun.com/news/articleView.html?idxno=3000000002055",
+"cat": "뉴스",
+"src": "IT조선",
+"title": "AI GPU의 역설…슈퍼컴퓨팅 전략 갈린 엔비디아·AMD·인텔",
+"url": "https://it.chosun.com/news/articleView.html?idxno=3000000002055",
+"date": "2026-11-29T15:00+09:00",
+"summary": "인공지능(AI) 시대를맞아 그래픽처리장치(GPU)의 연산 성능이 비약적으로 높아지고 있지만, 과학 연구나 정교한 시뮬레이션을 위한 슈퍼컴퓨팅 영역에서는 사정이 다르다. 최신 GPU가 AI에 필요한 저정밀도 연산에 최적화되면서 전통적인 슈퍼컴퓨터에 요구되는 고정밀도 연산 성능은 오히려 뒷걸음질하는 모습도 나타난다. 고정밀도…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.producthunt.com/products/overads-io",
+"cat": "프로젝트",
+"src": "Product Hunt",
+"title": "overads.io",
+"url": "https://www.producthunt.com/products/overads-io",
+"date": "2026-11-29T12:23+09:00",
+"summary": "Marketing and GTM that run while you sleep Discussion | Link",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.producthunt.com/products/retainiq-2",
+"cat": "프로젝트",
+"src": "Product Hunt",
+"title": "RetainIQ",
+"url": "https://www.producthunt.com/products/retainiq-2",
+"date": "2026-11-29T12:23+09:00",
+"summary": "Know which customers need attention, why & what to do next Discussion | Link",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.producthunt.com/products/nova-26",
+"cat": "프로젝트",
+"src": "Product Hunt",
+"title": "NOVA",
+"url": "https://www.producthunt.com/products/nova-26",
+"date": "2026-11-29T12:23+09:00",
+"summary": "Development to deployment, and everything after. Discussion | Link",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.producthunt.com/products/superrelay",
+"cat": "프로젝트",
+"src": "Product Hunt",
+"title": "Superrelay",
+"url": "https://www.producthunt.com/products/superrelay",
+"date": "2026-11-29T12:23+09:00",
+"summary": "One inbox for every app you ship, never priced per ticket Discussion | Link",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.producthunt.com/products/graypass",
+"cat": "프로젝트",
+"src": "Product Hunt",
+"title": "GrayPass",
+"url": "https://www.producthunt.com/products/graypass",
+"date": "2026-11-29T12:22+09:00",
+"summary": "Verify who’s in control before agents make sensitive actions Discussion | Link",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.producthunt.com/products/gutcheck-2",
+"cat": "프로젝트",
+"src": "Product Hunt",
+"title": "gutcheck",
+"url": "https://www.producthunt.com/products/gutcheck-2",
+"date": "2026-11-29T12:13+09:00",
+"summary": "Check your gut against the internet, inside Claude Code Discussion | Link",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.producthunt.com/products/dex-by-exmergo",
+"cat": "프로젝트",
+"src": "Product Hunt",
+"title": "Dex Telemetry",
+"url": "https://www.producthunt.com/products/dex-by-exmergo",
+"date": "2026-11-29T12:12+09:00",
+"summary": "Open-source Datadog for analytics Discussion | Link",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.producthunt.com/products/deardarling",
+"cat": "프로젝트",
+"src": "Product Hunt",
+"title": "DearDarling",
+"url": "https://www.producthunt.com/products/deardarling",
+"date": "2026-11-29T12:08+09:00",
+"summary": "A couples messenger with a mutual friend, Pip Discussion | Link",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.producthunt.com/products/wender",
+"cat": "프로젝트",
+"src": "Product Hunt",
+"title": "Wender Desktop",
+"url": "https://www.producthunt.com/products/wender",
+"date": "2026-11-29T11:57+09:00",
+"summary": "A 100% free Paper alternative Discussion | Link",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.producthunt.com/products/stacktrace",
+"cat": "프로젝트",
+"src": "Product Hunt",
+"title": "Stacktrace",
+"url": "https://www.producthunt.com/products/stacktrace",
+"date": "2026-11-29T11:56+09:00",
+"summary": "Real-time steering and guardrails for AI agents Discussion | Link",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.producthunt.com/products/airoom",
+"cat": "프로젝트",
+"src": "Product Hunt",
+"title": "airoom",
+"url": "https://www.producthunt.com/products/airoom",
+"date": "2026-11-29T11:51+09:00",
+"summary": "An open-source control room for your Claude Code agents Discussion | Link",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.producthunt.com/products/microsoft-decision-1-1",
+"cat": "프로젝트",
+"src": "Product Hunt",
+"title": "Microsoft-Decision-1.1",
+"url": "https://www.producthunt.com/products/microsoft-decision-1-1",
+"date": "2026-11-29T11:19+09:00",
+"summary": "Microsoft's decision model: calibrated, 2x faster, now GA Discussion | Link",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.producthunt.com/products/opencrawl",
+"cat": "프로젝트",
+"src": "Product Hunt",
+"title": "OpenCrawl",
+"url": "https://www.producthunt.com/products/opencrawl",
+"date": "2026-11-29T10:37+09:00",
+"summary": "Multiplayer for your coding agents Discussion | Link",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.producthunt.com/products/cognition-swe-2-1",
+"cat": "프로젝트",
+"src": "Product Hunt",
+"title": "Cognition SWE-2.1",
+"url": "https://www.producthunt.com/products/cognition-swe-2-1",
+"date": "2026-11-29T10:31+09:00",
+"summary": "A long-horizon coding model with a 10x faster Ultrafast mode Discussion | Link",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://it.chosun.com/news/articleView.html?idxno=3000000002065",
+"cat": "뉴스",
+"src": "IT조선",
+"title": "Brokerages Differ on Investor Risk Assessments for U.S. Stock Trading",
+"url": "https://it.chosun.com/news/articleView.html?idxno=3000000002065",
+"date": "2026-11-29T10:06+09:00",
+"summary": "Park Joo-hyun (a pseudonym), an office worker in his 50s, recently began investing in overseas stocks through Kakao Pay Securities’ stock accumulation service after seeing an adver…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://it.chosun.com/news/articleView.html?idxno=3000000002066",
+"cat": "뉴스",
+"src": "IT조선",
+"title": "Can Brokerage Stocks Yielding 9% Rebound Amid a Trading Slump and Bond Losses?",
+"url": "https://it.chosun.com/news/articleView.html?idxno=3000000002066",
+"date": "2026-11-29T10:06+09:00",
+"summary": "A sharp trading slump has battered brokerage stocks. As stock market turnover has shrunk to less than half its peak, brokerage shares have halved in value in just six months, makin…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.producthunt.com/products/rankthesearch",
+"cat": "프로젝트",
+"src": "Product Hunt",
+"title": "RankTheSearch",
+"url": "https://www.producthunt.com/products/rankthesearch",
+"date": "2026-11-29T08:24+09:00",
+"summary": "Make the TikTok posts your buyers are already searching for Discussion | Link",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.com/news/articleView.html?idxno=217901",
+"cat": "뉴스",
+"src": "AI타임스",
+"title": "정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=217901",
+"date": "2026-11-29T08:05+09:00",
+"summary": "정부의 3대 메가프로젝트 중 하나인 AI데이터센터(AIDC) 분야에서 첫 기가와트(GW)급 데이터센터가 강원도 동해에서 첫 삽을 떴다.과학기술정보통신부는 28일 강원도 동해시 북평제2일반산업단지에서 '동해 GS AI 데이터센터 착공식'이 열렸다고 밝혔다. 이날 착공식은 이재명 대통령을 비롯해 배경훈 부총리 겸 과기정통부 …",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://news.hada.io/topic?id=38022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"cat": "커뮤니티",
+"src": "GeekNews",
+"title": "AI 개발 경쟁은 불가피하지 않다",
+"url": "https://news.hada.io/topic?id=38022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"date": "2026-11-29T06:33+09:00",
+"summary": "지난해에는 AI의 도움을 받아도 디자인의 세부까지 직접 손봐야 했지만, 이제는 원하는 것을 설명하면 완성된 결과가 돌아옴 . 만드는 일이 쉬워지면서, 그 과정에서 사람이 직접 판단하고 관여하는 역할도 줄어듦 대형 AI 연구소들이 추구하는 재귀적 자기 개선 은 지능이 더 많은 지능을 만들다가 인간이 무슨 일이 일어나는지 이…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://archive95.net/",
+"cat": "프로젝트",
+"src": "Show HN",
+"title": "Show HN: Archive95, an independent archive of the early web",
+"url": "https://archive95.net/",
+"date": "2026-11-29T06:17+09:00",
+"summary": "72 points · 댓글 11",
+"image": "",
+"score": 72,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+"cat": "뉴스",
+"src": "TechCrunch",
+"title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+"url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+"date": "2026-11-29T05:45+09:00",
+"summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://tinysfo.com/",
+"cat": "프로젝트",
+"src": "Show HN",
+"title": "Show HN: I made a tiny live replica of SFO",
+"url": "https://tinysfo.com/",
+"date": "2026-11-29T05:19+09:00",
+"summary": "334 points · 댓글 108",
+"image": "",
+"score": 334,
+"important": true,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+"cat": "뉴스",
+"src": "The Verge",
+"title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+"url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+"date": "2026-11-29T03:54+09:00",
+"summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is pa…",
+"image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,0,100,100",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.com/news/articleView.html?idxno=217900",
+"cat": "뉴스",
+"src": "AI타임스",
+"title": "유발 하라리 \"AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것\"",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=217900",
+"date": "2026-11-29T03:31+09:00",
+"summary": "세계적인 역사학자 유발 하라리가 AI 발전이 초래할 가장 큰 위협으로 인류가 세상을 이해하는 능력을 잃는 '집단적 치매(Collective dementia)'를 꼽았다. 앞으로 5~20년 사이 금융과 정치, 과학 등 현대 문명을 움직이는 핵심 시스템이 인간의 지적 능력을 넘어서는 수준으로 발전, 인류가 무슨 일이 벌어지는…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.com/news/articleView.html?idxno=217899",
+"cat": "뉴스",
+"src": "AI타임스",
+"title": "샤오펑 \"휴머노이드 가격 전기차 수준\"...자동차 기술로 양산·수익화",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=217899",
+"date": "2026-11-29T03:02+09:00",
+"summary": "중국 전기차 업체 샤오펑이 내년 출시할 휴머노이드 로봇의 가격을 전기차 수준으로 책정할 계획이라고 밝혔다. 자동차 사업의 AI 기술과 부품 공급망, 양산 노하우를 활용해 로봇 생산 비용을 낮추고 소프트웨어 구독을 결합해 자동차 사업을 뛰어넘는 수익성을 확보한다는 구상이다.구훙디 샤오펑 부회장 겸 공동대표는 26일 블룸버그…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+"cat": "뉴스",
+"src": "TechCrunch",
+"title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+"url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+"date": "2026-11-29T02:46+09:00",
+"summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.com/news/articleView.html?idxno=217898",
+"cat": "뉴스",
+"src": "AI타임스",
+"title": "앤트로픽, 주가 11% 급등해 공모가 회복…12월 보호예수 해제가 변수",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=217898",
+"date": "2026-11-29T02:25+09:00",
+"summary": "앤트로픽 주가가 약 11% 급등하며 공모가를 회복했다. 이틀 연속 공모가를 밑돈 뒤 반등했지만, 다음 달 내부자 보유 주식의 보호예수 해제가 예정돼 있어 주가에 영향을 줄 변수로 남아 있다.앤트로픽은 27일(현지시간) 나스닥 시장에서 전 거래일 대비 10.98% 오른 91.88달러에 거래를 마쳤다. 공모가 83달러를 약 …",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.com/news/articleView.html?idxno=217897",
+"cat": "뉴스",
+"src": "AI타임스",
+"title": "스페이스X 우주 데이터센터 100만기 승인에 과학계 반발",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=217897",
+"date": "2026-11-29T02:09+09:00",
+"summary": "미국 연방통신위원회(FCC)가 스페이스X의 우주 데이터센터용 위성 최대 100만기 배치를 승인하자 과학계의 반발이 잇따르고 있다. 천체 관측 방해와 대기 오염, 위성 충돌 등 환경 문제는 물론 막대한 발사 비용과 냉각 문제로 사업의 실현 가능성에도 의문이 제기됐다.워싱턴포스트(WP)는 26일(현지시간) FCC의 스페이스X…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.com/news/articleView.html?idxno=217896",
+"cat": "뉴스",
+"src": "AI타임스",
+"title": "앤트로픽 전·현직 50여명 '수입 10% 기부' 서약…창업자 지분 80% 기부",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=217896",
+"date": "2026-11-29T01:45+09:00",
+"summary": "앤트로픽의 기업공개(IPO)로 막대한 부를 쌓은 창업자와 연구자들의 독특한 기부 문화가 주목받고 있다. 다리오 아모데이 CEO를 비롯한 전·현직 직원 최소 50명이 평생 수입의 10% 이상을 기부하겠다고 서약했으며, 공동 창업자 7명은 보유 지분의 80%를 자선단체에 기부하기로 약속했다.월스트리트저널(WSJ)은 26일(현…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.com/news/articleView.html?idxno=217892",
+"cat": "뉴스",
+"src": "AI타임스",
+"title": "사카나 AI, 30B급 추론 모델 '나마즈 스몰' 공개...웹 검색서 120B 모델 압도",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=217892",
+"date": "2026-11-29T01:38+09:00",
+"summary": "일본의 사카나 AI가 엔비디아의 오픈 모델을 기반으로 웹 검색과 장문서 이해 능력을 강화한 소형 추론 모델을 공개했다. 자체 평가에서 매개변수가 4배 많은 엔비디아 모델의 평균 성능을 넘어섰으며, 기업의 자체 서버에서도 운영할 수 있도록 개발했다.사카나 AI는 25일 공식 블로그를 통해 300억개 매개변수 규모의 추론 모…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.com/news/articleView.html?idxno=217893",
+"cat": "뉴스",
+"src": "AI타임스",
+"title": "프리즘ML, 5.9GB AI 모델 '본사이 2.5' 출시...코딩·에이전트 성능 대폭 향상",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=217893",
+"date": "2026-11-29T01:20+09:00",
+"summary": "프리즘ML(PrismML)이 270억개 매개변수 규모의 AI 모델을 5.9GB로 압축한 오픈웨이트 모델을 출시했다. 기존 버전과 동일한 용량을 유지하면서도 원본 모델의 99%에 달하는 도구 호출 성능과 90% 수준의 에이전트 코딩 성능을 구현, 개인용 기기에서 AI 에이전트를 실행할 가능성을 높였다.프리즘ML은 24일(현…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.com/news/articleView.html?idxno=217894",
+"cat": "뉴스",
+"src": "AI타임스",
+"title": "바이트댄스, AI 에이전트 강화학습 도구 '라미나' 공개...GPU 사용 시간 64% 절감",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=217894",
+"date": "2026-11-29T01:09+09:00",
+"summary": "바이트댄스가 AI 에이전트의 강화학습에 필요한 GPU 자원을 크게 줄이는 오픈소스 도구를 공개했다. 코딩 에이전트 학습 실험에서 기존 방식 대비 GPU 사용 시간을 64%, 학습 샘플을 33% 줄이면서도 모델 성능을 높였다.바이트댄스의 AI 연구 조직 시드(Seed)와 홍콩대학교 공동 연구진은 24일 대형언어모델(LLM)…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://www.aitimes.com/news/articleView.html?idxno=217891",
+"cat": "뉴스",
+"src": "AI타임스",
+"title": "앨리스 황 관련 중국 데이터센터서 블랙웰 확인…일련번호까지 추적",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=217891",
+"date": "2026-11-29T00:49+09:00",
+"summary": "앨리스 황과 관련된 중국 상하이 데이터센터에 미국의 수출 규제 대상인 엔비디아의 '블랙웰' AI 칩이 설치된 사실이 문서를 통해 확인됐다. 젠슨 황 엔비디아 CEO가 크기와 무게 때문에 밀수가 어렵다고 설명했던 대형 서버 랙의 일련번호와 제조사까지 밝혀졌다.블룸버그는 27일(현지시간) 중국 규제 당국에 제출된 금융기관 서…",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+"cat": "뉴스",
+"src": "TechCrunch",
+"title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+"url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+"date": "2026-11-28T23:00+09:00",
+"summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+"image": "",
+"score": 0,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://scriptor-pro.github.io/luciole-mono/",
+"cat": "프로젝트",
+"src": "Show HN",
+"title": "Show HN: Luciole Mono – terminal font designed for legibility",
+"url": "https://scriptor-pro.github.io/luciole-mono/",
+"date": "2026-11-28T21:50+09:00",
+"summary": "167 points · 댓글 62",
+"image": "",
+"score": 167,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
 "id": "https://www.aitimes.com/news/articleView.html?idxno=217889",
 "cat": "뉴스",
 "src": "AI타임스",
@@ -11,6 +739,32 @@
 "score": 0,
 "important": false,
 "added": "2026-11-28T13:24+09:00"
+},
+{
+"id": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+"cat": "커뮤니티",
+"src": "Hacker News",
+"title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+"url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+"date": "2026-11-28T20:57+09:00",
+"summary": "277 points · 댓글 89",
+"image": "",
+"score": 277,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
+"id": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+"cat": "커뮤니티",
+"src": "Hacker News",
+"title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+"url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+"date": "2026-11-28T19:37+09:00",
+"summary": "932 points · 댓글 360",
+"image": "",
+"score": 932,
+"important": true,
+"added": "2026-11-29T12:23+09:00"
 },
 {
 "id": "https://www.aitimes.com/news/articleView.html?idxno=217895",
@@ -325,6 +1079,19 @@
 "added": "2026-11-28T13:24+09:00"
 },
 {
+"id": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+"cat": "커뮤니티",
+"src": "Hacker News",
+"title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+"url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+"date": "2026-11-28T10:32+09:00",
+"summary": "220 points · 댓글 179",
+"image": "",
+"score": 220,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
 "id": "https://www.producthunt.com/products/gpyou",
 "cat": "프로젝트",
 "src": "Product Hunt",
@@ -377,6 +1144,19 @@
 "added": "2026-11-28T13:24+09:00"
 },
 {
+"id": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+"cat": "프로젝트",
+"src": "Show HN",
+"title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+"url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+"date": "2026-11-28T03:59+09:00",
+"summary": "62 points · 댓글 15",
+"image": "",
+"score": 62,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
 "id": "https://www.aitimes.kr/news/articleView.html?idxno=42930",
 "cat": "뉴스",
 "src": "인공지능신문",
@@ -424,7 +1204,7 @@
 "date": "2026-11-28T02:56+09:00",
 "summary": "115 points · 댓글 33",
 "image": "",
-"score": 115,
+"score": 171,
 "important": false,
 "added": "2026-11-28T13:24+09:00"
 },
@@ -437,9 +1217,22 @@
 "date": "2026-11-28T02:45+09:00",
 "summary": "206 points · 댓글 244",
 "image": "",
-"score": 206,
+"score": 219,
 "important": false,
 "added": "2026-11-28T13:24+09:00"
+},
+{
+"id": "https://github.com/oil-oil/oil-slide",
+"cat": "스킬",
+"src": "새 Claude 스킬",
+"title": "oil-oil/oil-slide",
+"url": "https://github.com/oil-oil/oil-slide",
+"date": "2026-11-28T02:43+09:00",
+"summary": "★47 · AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套…",
+"image": "https://opengraph.githubassets.com/1/oil-oil/oil-slide",
+"score": 47,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
 },
 {
 "id": "https://www.aitimes.kr/news/articleView.html?idxno=42927",
@@ -453,6 +1246,19 @@
 "score": 0,
 "important": false,
 "added": "2026-11-28T13:24+09:00"
+},
+{
+"id": "https://github.com/lumtekvn/lumreels",
+"cat": "MCP",
+"src": "새 MCP 저장소",
+"title": "lumtekvn/lumreels",
+"url": "https://github.com/lumtekvn/lumreels",
+"date": "2026-11-28T02:34+09:00",
+"summary": "★98 · Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+"image": "https://opengraph.githubassets.com/1/lumtekvn/lumreels",
+"score": 98,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
 },
 {
 "id": "https://www.aitimes.kr/news/articleView.html?idxno=42926",
@@ -606,7 +1412,7 @@
 "date": "2026-11-28T00:03+09:00",
 "summary": "166 points · 댓글 1",
 "image": "",
-"score": 166,
+"score": 168,
 "important": false,
 "added": "2026-11-28T13:24+09:00"
 },
@@ -619,7 +1425,7 @@
 "date": "2026-11-28T00:01+09:00",
 "summary": "341 points · 댓글 115",
 "image": "",
-"score": 341,
+"score": 419,
 "important": true,
 "added": "2026-11-28T13:24+09:00"
 },
@@ -671,7 +1477,7 @@
 "date": "2026-11-27T23:37+09:00",
 "summary": "76 points · 댓글 25",
 "image": "",
-"score": 76,
+"score": 87,
 "important": false,
 "added": "2026-11-28T13:24+09:00"
 },
@@ -713,6 +1519,19 @@
 "score": 0,
 "important": false,
 "added": "2026-11-28T13:24+09:00"
+},
+{
+"id": "https://github.com/Haruhi764/OmniSolidWorks-Skill",
+"cat": "스킬",
+"src": "새 에이전트 스킬",
+"title": "Haruhi764/OmniSolidWorks-Skill",
+"url": "https://github.com/Haruhi764/OmniSolidWorks-Skill",
+"date": "2026-11-27T23:22+09:00",
+"summary": "★90 · Evidence-driven native SolidWorks automation for parametric parts, assemblies, exploded views and engineering drawings.",
+"image": "https://opengraph.githubassets.com/1/Haruhi764/OmniSolidWorks-Skill",
+"score": 90,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
 },
 {
 "id": "https://www.aitimes.com/news/articleView.html?idxno=217869",
@@ -817,6 +1636,19 @@
 "score": 0,
 "important": false,
 "added": "2026-11-27T13:39+09:00"
+},
+{
+"id": "https://github.com/CodeGeek04/agent-desktop-fleet",
+"cat": "MCP",
+"src": "새 MCP 저장소",
+"title": "CodeGeek04/agent-desktop-fleet",
+"url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+"date": "2026-11-27T21:19+09:00",
+"summary": "★153 · Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+"image": "https://opengraph.githubassets.com/1/CodeGeek04/agent-desktop-fleet",
+"score": 153,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
 },
 {
 "id": "https://www.aitimes.kr/news/articleView.html?idxno=42922",
@@ -1802,7 +2634,7 @@
 "date": "2026-11-27T06:37+09:00",
 "summary": "★92 · Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
 "image": "https://opengraph.githubassets.com/1/thebodytheory01-commits/final-round-ai-desktop",
-"score": 92,
+"score": 211,
 "important": false,
 "added": "2026-11-28T13:24+09:00"
 },
@@ -1867,7 +2699,7 @@
 "date": "2026-11-27T02:53+09:00",
 "summary": "★443 · fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
 "image": "https://opengraph.githubassets.com/1/gary23w/f-ck_data_brokers",
-"score": 776,
+"score": 1408,
 "important": true,
 "added": "2026-11-27T13:39+09:00"
 },
@@ -1883,6 +2715,19 @@
 "score": 0,
 "important": false,
 "added": "2026-11-27T13:39+09:00"
+},
+{
+"id": "https://github.com/sol1560/Captae",
+"cat": "MCP",
+"src": "새 MCP 저장소",
+"title": "sol1560/Captae",
+"url": "https://github.com/sol1560/Captae",
+"date": "2026-11-27T02:28+09:00",
+"summary": "★735 · Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+"image": "https://opengraph.githubassets.com/1/sol1560/Captae",
+"score": 735,
+"important": true,
+"added": "2026-11-29T12:23+09:00"
 },
 {
 "id": "https://www.aitimes.com/news/articleView.html?idxno=217835",
@@ -1958,7 +2803,7 @@
 "date": "2026-11-27T01:51+09:00",
 "summary": "61 points · 댓글 16",
 "image": "",
-"score": 61,
+"score": 63,
 "important": false,
 "added": "2026-11-28T13:24+09:00"
 },
@@ -2062,7 +2907,7 @@
 "date": "2026-11-26T23:44+09:00",
 "summary": "95 points · 댓글 27",
 "image": "",
-"score": 302,
+"score": 311,
 "important": true,
 "added": "2026-11-27T13:39+09:00"
 },
@@ -2101,7 +2946,7 @@
 "date": "2026-11-26T23:00+09:00",
 "summary": "★71 · Soy ağacından kaynaklı aile tarihi raporu ve Türkçe seslendirmeli göç haritası videosu üreten Claude Code skill'i",
 "image": "https://opengraph.githubassets.com/1/f/family-migration-story",
-"score": 123,
+"score": 137,
 "important": false,
 "added": "2026-11-27T13:39+09:00"
 },
@@ -2166,7 +3011,7 @@
 "date": "2026-11-26T21:22+09:00",
 "summary": "★113 · Agent skill that draws an original icon library matching your design system (React, Vue, Svelte, React Native, SVG).",
 "image": "https://opengraph.githubassets.com/1/sergiobanhos/generate-icons",
-"score": 174,
+"score": 190,
 "important": false,
 "added": "2026-11-27T13:39+09:00"
 },
@@ -2972,7 +3817,7 @@
 "date": "2026-11-26T12:33+09:00",
 "summary": "92 points · 댓글 41",
 "image": "",
-"score": 124,
+"score": 125,
 "important": false,
 "added": "2026-11-27T13:39+09:00"
 },
@@ -3024,7 +3869,7 @@
 "date": "2026-11-26T08:32+09:00",
 "summary": "★99 · Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas, estratégia e operação. 7 chefes, 38 skills em português, Buffer, Google Maps e API para o seu agent…",
 "image": "https://opengraph.githubassets.com/1/matheusmongarde/central",
-"score": 99,
+"score": 108,
 "important": false,
 "added": "2026-11-28T13:24+09:00"
 },
@@ -3193,9 +4038,22 @@
 "date": "2026-11-26T04:40+09:00",
 "summary": "★158 · Free frontend design skill for Claude Code, Codex and Cursor: designs your UI on a UX Pilot canvas, then builds it in your code",
 "image": "https://opengraph.githubassets.com/1/uxpilot-ai/frontend-design-skill",
-"score": 196,
+"score": 194,
 "important": false,
 "added": "2026-11-26T13:35+09:00"
+},
+{
+"id": "https://github.com/lifan-builds/poe2brain",
+"cat": "MCP",
+"src": "새 MCP 저장소",
+"title": "lifan-builds/poe2brain",
+"url": "https://github.com/lifan-builds/poe2brain",
+"date": "2026-11-26T04:34+09:00",
+"summary": "★98 · Agent-native Path of Exile 2 (0.5.5) intelligence engine & live web workbench: headless LuaJIT PoB2 dewatering, 353 sleeper builds, Trade2 upgrades, crafting EV & 2AM filters…",
+"image": "https://opengraph.githubassets.com/1/lifan-builds/poe2brain",
+"score": 98,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
 },
 {
 "id": "https://www.aitimes.kr/news/articleView.html?idxno=42890",
@@ -3323,7 +4181,7 @@
 "date": "2026-11-26T02:42+09:00",
 "summary": "★111 · Robotics agent skills (MuJoCo, perception, planning, sim2real, bring-up) for Claude Code, Antigravity, Codex, Gemini CLI, Cursor and more. Adapted from google-deepmind/robot…",
 "image": "https://opengraph.githubassets.com/1/eust-w/open-robotics-plugin",
-"score": 111,
+"score": 126,
 "important": false,
 "added": "2026-11-28T13:24+09:00"
 },
@@ -3765,7 +4623,7 @@
 "date": "2026-11-25T19:35+09:00",
 "summary": "★1,266 · The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI g…",
 "image": "https://opengraph.githubassets.com/1/nexu-io/opengame",
-"score": 2390,
+"score": 3019,
 "important": true,
 "added": "2026-11-27T13:39+09:00"
 },
@@ -3817,7 +4675,7 @@
 "date": "2026-11-25T18:26+09:00",
 "summary": "★243 · Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
 "image": "https://opengraph.githubassets.com/1/Moh4696/inkworks-skill",
-"score": 543,
+"score": 581,
 "important": true,
 "added": "2026-11-26T13:35+09:00"
 },
@@ -3874,6 +4732,19 @@
 "added": "2026-11-25T14:08+09:00"
 },
 {
+"id": "https://github.com/OrenFang/orencut",
+"cat": "스킬",
+"src": "새 에이전트 스킬",
+"title": "OrenFang/orencut",
+"url": "https://github.com/OrenFang/orencut",
+"date": "2026-11-25T17:58+09:00",
+"summary": "★53 · OrenCut · 33 可编辑的静音 Remotion 动效组件，附可视化预览和 Agent Skill。",
+"image": "https://opengraph.githubassets.com/1/OrenFang/orencut",
+"score": 53,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
 "id": "https://github.com/op7418/guizang-magi2-skill",
 "cat": "스킬",
 "src": "새 Claude 스킬",
@@ -3882,7 +4753,7 @@
 "date": "2026-11-25T17:43+09:00",
 "summary": "★40 · 歸藏 MAGI-2 Skill：打通 Video to Code（视频转一镜到底交互网页）与 Code to Video（代码动作预演控制 AI 视频）的 Agent Skill，内置 MAGI-2 提示词优化与 LibTV MCP 修复。AI Agent Skill for Antigravity, Claude Code & Codex.",
 "image": "https://opengraph.githubassets.com/1/op7418/guizang-magi2-skill",
-"score": 83,
+"score": 88,
 "important": false,
 "added": "2026-11-26T13:35+09:00"
 },
@@ -3947,7 +4818,7 @@
 "date": "2026-11-25T15:44+09:00",
 "summary": "★228 · Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
 "image": "https://opengraph.githubassets.com/1/erkamyaman/rea-games",
-"score": 433,
+"score": 488,
 "important": true,
 "added": "2026-11-26T13:35+09:00"
 },
@@ -3973,7 +4844,7 @@
 "date": "2026-11-25T15:18+09:00",
 "summary": "★90 · SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
 "image": "https://opengraph.githubassets.com/1/ankurmans/caldrin-search-oss",
-"score": 154,
+"score": 187,
 "important": false,
 "added": "2026-11-27T13:39+09:00"
 },
@@ -4155,7 +5026,7 @@
 "date": "2026-11-25T13:31+09:00",
 "summary": "341 points · 댓글 79",
 "image": "",
-"score": 356,
+"score": 358,
 "important": true,
 "added": "2026-11-26T13:35+09:00"
 },
@@ -4428,7 +5299,7 @@
 "date": "2026-11-25T09:19+09:00",
 "summary": "★74 · Use local MCP tools in Gemini Web & Google AI Studio. Community fork of MCP SuperAssistant with auto-submit fixes, compact prompts, and WebCodex/RTK support.",
 "image": "https://opengraph.githubassets.com/1/andrewngcanton-gif/MCP-SuperAssistant-G",
-"score": 74,
+"score": 90,
 "important": false,
 "added": "2026-11-28T13:24+09:00"
 },
@@ -4675,7 +5546,7 @@
 "date": "2026-11-25T04:46+09:00",
 "summary": "68 points · 댓글 61",
 "image": "",
-"score": 68,
+"score": 114,
 "important": false,
 "added": "2026-11-28T13:24+09:00"
 },
@@ -5065,7 +5936,7 @@
 "date": "2026-11-25T01:11+09:00",
 "summary": "89 points · 댓글 16",
 "image": "",
-"score": 110,
+"score": 111,
 "important": false,
 "added": "2026-11-25T14:08+09:00"
 },
@@ -5793,7 +6664,7 @@
 "date": "2026-11-24T18:15+09:00",
 "summary": "★132 · Curated and updated daily: agentic commerce protocols (UCP, ACP, AP2, MCP, x402), SDKs, payment providers, open source implementations and the latest news.",
 "image": "https://opengraph.githubassets.com/1/sthamann/awesome-agentic-commerce",
-"score": 131,
+"score": 132,
 "important": false,
 "added": "2026-11-26T13:35+09:00"
 },
@@ -5845,7 +6716,7 @@
 "date": "2026-11-24T16:03+09:00",
 "summary": "53 points · 댓글 26",
 "image": "",
-"score": 56,
+"score": 57,
 "important": false,
 "added": "2026-11-27T13:39+09:00"
 },
@@ -6105,7 +6976,7 @@
 "date": "2026-11-24T14:40+09:00",
 "summary": "★62 · Claude Code skills that turn one article into an SEO blog post and a 30s Short with your AI twin, scheduled with Postiz",
 "image": "https://opengraph.githubassets.com/1/gitroomhq/postiz-content-skills",
-"score": 82,
+"score": 85,
 "important": false,
 "added": "2026-11-26T13:35+09:00"
 },
@@ -6170,7 +7041,7 @@
 "date": "2026-11-24T12:24+09:00",
 "summary": "134 points · 댓글 27",
 "image": "",
-"score": 148,
+"score": 151,
 "important": false,
 "added": "2026-11-27T13:39+09:00"
 },
@@ -6487,6 +7358,19 @@
 "added": "2026-11-24T15:35+09:00"
 },
 {
+"id": "https://github.com/hirosassa/lean-verify",
+"cat": "스킬",
+"src": "새 에이전트 스킬",
+"title": "hirosassa/lean-verify",
+"url": "https://github.com/hirosassa/lean-verify",
+"date": "2026-11-24T06:14+09:00",
+"summary": "★53 · Claude Code skill: find bugs and prove optimizations equivalent with Lean 4",
+"image": "https://opengraph.githubassets.com/1/hirosassa/lean-verify",
+"score": 53,
+"important": false,
+"added": "2026-11-29T12:23+09:00"
+},
+{
 "id": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
 "cat": "뉴스",
 "src": "The Verge",
@@ -6508,7 +7392,7 @@
 "date": "2026-11-24T05:59+09:00",
 "summary": "★60 · Portable Agent Skill for evidence-driven research, experimentation, and bounded optimization",
 "image": "https://opengraph.githubassets.com/1/AyushRajSinghParihar/weaponized-curiosity",
-"score": 197,
+"score": 200,
 "important": false,
 "added": "2026-11-24T15:35+09:00"
 },
@@ -6859,7 +7743,7 @@
 "date": "2026-11-24T00:55+09:00",
 "summary": "★61 · Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
 "image": "https://opengraph.githubassets.com/1/EL4CTEO/shrink-anything",
-"score": 396,
+"score": 428,
 "important": true,
 "added": "2026-11-24T15:35+09:00"
 },
@@ -6872,7 +7756,7 @@
 "date": "2026-11-24T00:36+09:00",
 "summary": "★94 · Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
 "image": "https://opengraph.githubassets.com/1/CybeDefend/cybedefend",
-"score": 126,
+"score": 157,
 "important": false,
 "added": "2026-11-27T13:39+09:00"
 },
@@ -6950,7 +7834,7 @@
 "date": "2026-11-24T00:23+09:00",
 "summary": "★72 · Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at s…",
 "image": "https://opengraph.githubassets.com/1/scrolltide/ai-studio-skill",
-"score": 119,
+"score": 148,
 "important": false,
 "added": "2026-11-25T14:08+09:00"
 },
@@ -7327,7 +8211,7 @@
 "date": "2026-11-23T20:06+09:00",
 "summary": "★117 · 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
 "image": "https://opengraph.githubassets.com/1/DeadInternetStudios/100x-engineer-skill",
-"score": 980,
+"score": 1830,
 "important": true,
 "added": "2026-11-27T13:39+09:00"
 },
@@ -7418,7 +8302,7 @@
 "date": "2026-11-23T19:06+09:00",
 "summary": "★108 · Claude Code・Codex・Antigravity などの AI コーディングエージェントに、執筆意図と文機能つきで一文ずつ日本語の文章を執筆・レビューさせるスキルと閲覧アプリ",
 "image": "https://opengraph.githubassets.com/1/MaryCache/tsuzuri",
-"score": 155,
+"score": 162,
 "important": false,
 "added": "2026-11-24T15:35+09:00"
 },
@@ -7562,7 +8446,7 @@
 "summary": "★+1,716 오늘 · A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerabilit…",
 "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
 "added": "2026-11-23T15:30+09:00",
-"score": 1608,
+"score": 1367,
 "important": true
 },
 {
@@ -7575,7 +8459,7 @@
 "summary": "★+788 오늘 · An agentic skills framework & software development methodology that works.",
 "image": "https://opengraph.githubassets.com/1/obra/superpowers",
 "added": "2026-11-23T15:30+09:00",
-"score": 922,
+"score": 819,
 "important": true
 },
 {
@@ -7588,7 +8472,7 @@
 "summary": "★+699 오늘 · \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
 "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
 "added": "2026-11-23T15:30+09:00",
-"score": 666,
+"score": 561,
 "important": true
 },
 {
@@ -7601,7 +8485,7 @@
 "summary": "★+473 오늘 · 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
 "image": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
 "added": "2026-11-23T15:30+09:00",
-"score": 660,
+"score": 395,
 "important": false
 },
 {
@@ -7614,7 +8498,7 @@
 "summary": "★+294 오늘 · Cursor plugin specification and official plugins",
 "image": "https://opengraph.githubassets.com/1/cursor/plugins",
 "added": "2026-11-23T15:30+09:00",
-"score": 243,
+"score": 215,
 "important": false
 },
 {
@@ -7627,7 +8511,7 @@
 "summary": "★+915 오늘 · Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
 "image": "https://opengraph.githubassets.com/1/firecrawl/firecrawl",
 "added": "2026-11-23T15:30+09:00",
-"score": 822,
+"score": 717,
 "important": true
 },
 {
@@ -7640,7 +8524,7 @@
 "summary": "★+163 오늘 · The official NGINX Open Source repository.",
 "image": "https://opengraph.githubassets.com/1/nginx/nginx",
 "added": "2026-11-23T15:30+09:00",
-"score": 146,
+"score": 135,
 "important": false
 },
 {
@@ -7653,7 +8537,7 @@
 "summary": "★+158 오늘 · OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
 "image": "https://opengraph.githubassets.com/1/openvinotoolkit/openvino",
 "added": "2026-11-23T15:30+09:00",
-"score": 151,
+"score": 113,
 "important": false
 },
 {
@@ -7666,7 +8550,7 @@
 "summary": "★+518 오늘 · Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermai…",
 "image": "https://opengraph.githubassets.com/1/cathrynlavery/diagram-design",
 "added": "2026-11-23T15:30+09:00",
-"score": 725,
+"score": 495,
 "important": true
 },
 {
@@ -7679,7 +8563,7 @@
 "summary": "★+668 오늘 · AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
 "image": "https://opengraph.githubassets.com/1/mvanhorn/last30days-skill",
 "added": "2026-11-23T15:30+09:00",
-"score": 675,
+"score": 513,
 "important": false
 },
 {
@@ -7692,7 +8576,7 @@
 "summary": "★+494 오늘 · A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as An…",
 "image": "https://opengraph.githubassets.com/1/google-labs-code/stitch-skills",
 "added": "2026-11-23T15:30+09:00",
-"score": 311,
+"score": 293,
 "important": false
 },
 {
@@ -7705,7 +8589,7 @@
 "summary": "★+621 오늘 · Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data saf…",
 "image": "https://opengraph.githubassets.com/1/mjmirza/app-store-compliance",
 "added": "2026-11-23T15:30+09:00",
-"score": 530,
+"score": 908,
 "important": false
 },
 {
@@ -7718,7 +8602,7 @@
 "summary": "★+399 오늘 · The open-source agent for CI/CD reliability.",
 "image": "https://opengraph.githubassets.com/1/Tracer-Cloud/opensre",
 "added": "2026-11-23T15:30+09:00",
-"score": 328,
+"score": 272,
 "important": false
 },
 {
@@ -7731,7 +8615,7 @@
 "summary": "★+542 오늘 · There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, …",
 "image": "https://opengraph.githubassets.com/1/toeverything/AFFiNE",
 "added": "2026-11-23T15:30+09:00",
-"score": 474,
+"score": 498,
 "important": false
 },
 {
@@ -7744,7 +8628,7 @@
 "summary": "★+701 오늘 · The only downloader you need. 下载器的集大成者。",
 "image": "https://opengraph.githubassets.com/1/XiaoYouChR/Ghost-Downloader-3",
 "added": "2026-11-23T15:30+09:00",
-"score": 836,
+"score": 654,
 "important": true
 },
 {
@@ -7757,7 +8641,7 @@
 "summary": "★+641 오늘 · AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing.",
 "image": "https://opengraph.githubassets.com/1/zhouxiaoka/autoclip",
 "added": "2026-11-23T15:30+09:00",
-"score": 718,
+"score": 513,
 "important": false
 },
 {
@@ -8055,7 +8939,7 @@
 "date": "2026-11-23T10:47+09:00",
 "summary": "★77 · 🌟 Curated list of awesome Google Antigravity plugins, UI Sidecars, Desktop HUDs, CLI statuslines, MCP bundles, Skills & Marketplace extensions (English / 中文)",
 "image": "https://opengraph.githubassets.com/1/biTQ-m/awesome-antigravity-plugins",
-"score": 87,
+"score": 90,
 "important": false,
 "added": "2026-11-26T13:35+09:00"
 },
@@ -8107,7 +8991,7 @@
 "date": "2026-11-23T10:06+09:00",
 "summary": "★576 · KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线…",
 "image": "https://opengraph.githubassets.com/1/chanke17/KuroCat",
-"score": 773,
+"score": 820,
 "important": true,
 "added": "2026-11-26T13:35+09:00"
 },
